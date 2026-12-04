@@ -3,7 +3,7 @@
 Senior Design Verification Engineer at Microchip Technology (Chandler, AZ). I verify ARM Cortex-based SoCs and IP with SystemVerilog and UVM, and I build automation that makes verification teams faster.
 
 **What I work on**
-- Constrained-random UVM testbenches and coverage closure for IP such as a Gigabit Ethernet MAC with 10BASE-T1S PHY and a flash controller
+- Constrained-random UVM testbenches and coverage closure for IP
 - SoC integration testing in C and UVM, plus gate-level simulation debug
 - Python automation for regressions, coverage reporting and results dashboards
 - Specification-driven, AI-assisted verification: deriving requirements from specs, generating and reviewing tests, and flagging spec ambiguities
